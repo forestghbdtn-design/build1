@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ремонт квартир под ключ — Стерлитамак</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Roboto+Condensed:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="header" id="header">
+    <div class="container header-in">
+      <a href="#" class="logo">РЕМСТРОЙ<span>74</span></a>
+      <nav class="nav">
+        <a href="#services">Услуги</a>
+        <a href="#calc">Цены</a>
+        <a href="#works">Работы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#form" class="btn-header">Вызвать замерщика</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="tag">Стерлитамак и пригород</span>
+        <h1>РЕМОНТ КВАРТИР<br>ПОД КЛЮЧ</h1>
+        <p>Фиксированная смета в договоре. Не меняем цену в процессе. Гарантия 2 года на все работы.</p>
+        <div class="hero-actions">
+          <a href="#form" class="btn-main">Бесплатный замер</a>
+          <a href="tel:+79000000000" class="phone">+7 (900) 000-00-00</a>
+        </div>
+        <div class="hero-badges">
+          <div><strong>8 лет</strong><span>на рынке</span></div>
+          <div><strong>140+</strong><span>объектов</span></div>
+          <div><strong>0 ₽</strong><span>за смету</span></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="images/4.jpeg" alt="Ремонт" onerror="this.parentElement.style.background='#cbd5e1'; this.remove()">
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Что делаем</span>
+        <h2>Виды работ и цены за м²</h2>
+      </div>
+      <div class="services-grid">
+        <div class="card">
+          <span class="num">01</span>
+          <h3>Черновой ремонт</h3>
+          <p>Демонтаж, электрика, сантехника, штукатурка, стяжка.</p>
+          <div class="price">от 4 500 ₽/м²</div>
+        </div>
+        <div class="card">
+          <span class="num">02</span>
+          <h3>Ремонт под ключ</h3>
+          <p>Полный цикл от проекта до уборки и расстановки мебели.</p>
+          <div class="price">от 9 000 ₽/м²</div>
+        </div>
+        <div class="card">
+          <span class="num">03</span>
+          <h3>Косметический</h3>
+          <p>Обои, покраска, замена полов, быстрый освежающий ремонт.</p>
+          <div class="price">от 3 500 ₽/м²</div>
+        </div>
+        <div class="card">
+          <span class="num">04</span>
+          <h3>Санузел под ключ</h3>
+          <p>Гидроизоляция, плитка, разводка, установка сантехники.</p>
+          <div class="price">от 65 000 ₽</div>
+        </div>
+        <div class="card">
+          <span class="num">05</span>
+          <h3>Электрика и сантехника</h3>
+          <p>Замена проводки, щитки, трубы, теплые полы.</p>
+          <div class="price">от 1 200 ₽/м²</div>
+        </div>
+        <div class="card">
+          <span class="num">06</span>
+          <h3>Дизайн-проект</h3>
+          <p>Планировка, 3D-визуализация, подбор материалов.</p>
+          <div class="price">от 1 500 ₽/м²</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calc" class="calc-section">
+    <div class="container calc-box">
+      <div class="calc-text">
+        <span class="tag">Онлайн-расчет</span>
+        <h2>Узнайте стоимость за 5 секунд</h2>
+        <p>Введите площадь квартиры — покажем вилку цены.</p>
+        <div class="calc-inputs">
+          <label>Площадь, м²
+            <input type="number" id="area" value="45" min="10" max="300">
+          </label>
+          <label>Тип ремонта
+            <select id="type">
+              <option value="3500">Косметический</option>
+              <option value="4500">Черновой</option>
+              <option value="9000" selected>Под ключ</option>
+            </select>
+          </label>
+        </div>
+      </div>
+      <div class="calc-result">
+        <span>Примерная стоимость</span>
+        <div id="calcPrice">405 000 – 486 000 ₽</div>
+        <a href="#form" class="btn-main">Зафиксировать цену</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" class="section">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Портфолио</span>
+        <h2>Последние объекты</h2>
+      </div>
+      <div class="works-grid">
+        <div class="work">
+          <img src="images/1.jpeg" alt="Проект 1" onerror="this.parentElement.style.background='#cbd5e1'; this.remove()">
+          <div class="work-info"><h3>2-к квартира, 62 м²</h3><span>Под ключ • 45 дней</span></div>
+        </div>
+        <div class="work">
+          <img src="images/2.jpeg" alt="Проект 2" onerror="this.parentElement.style.background='#cbd5e1'; this.remove()">
+          <div class="work-info"><h3>Студия, 34 м²</h3><span>Черновой • 20 дней</span></div>
+        </div>
+        <div class="work">
+          <img src="images/3.jpeg" alt="Проект 3" onerror="this.parentElement.style.background='#cbd5e1'; this.remove()">
+          <div class="work-info"><h3>Дом, 120 м²</h3><span>Под ключ • 90 дней</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps">
+    <div class="container">
+      <div class="sec-head">
+        <span class="tag">Процесс</span>
+        <h2>Как проходит работа</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step"><span>01</span><h3>Замер</h3><p>Выезд бесплатно, замер и обсуждение задач.</p></div>
+        <div class="step"><span>02</span><h3>Смета</h3><p>Фиксируем цену и сроки в договоре.</p></div>
+        <div class="step"><span>03</span><h3>Ремонт</h3><p>Работаем по этапам, фотоотчет каждую неделю.</p></div>
+        <div class="step"><span>04</span><h3>Сдача</h3><p>Принимаете работу, подписываем акт, гарантия 2 года.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="form" class="form-section">
+    <div class="container form-grid">
+      <div>
+        <span class="tag">Заявка</span>
+        <h2>Вызвать замерщика бесплатно</h2>
+        <p>Приедем в удобное время, посчитаем смету при вас.</p>
+        <p class="contact-line"><strong>Адрес:</strong> г. Стерлитамак, ул. [Адрес]</p>
+        <p class="contact-line"><strong>Режим:</strong> Ежедневно 08:00–21:00</p>
+      </div>
+      <form id="leadForm" novalidate>
+        <input type="text" id="name" placeholder="Ваше имя">
+        <input type="tel" id="phone" placeholder="Телефон">
+        <input type="text" id="areaInput" placeholder="Площадь, м² (необязательно)">
+        <button type="submit" class="btn-main">Отправить заявку</button>
+        <p id="success"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer" id="contacts">
+    <div class="container footer-in">
+      <div class="logo">РЕМСТРОЙ<span>74</span></div>
+      <p>© 2026 Ремонт квартир в Стерлитамаке</p>
+      <a href="tel:+79000000000">+7 (900) 000-00-00</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
